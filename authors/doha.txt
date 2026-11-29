@@ -1,0 +1,2 @@
+Hi! I'm a web developer and programmer currently building interactive projects with HTML, CSS, and SQL.
+Currently learning: Front-end layout design, responsive CSS, and database management
